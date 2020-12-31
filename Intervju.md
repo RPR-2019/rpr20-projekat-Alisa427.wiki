@@ -1,18 +1,19 @@
 "Aplikacija za praćenje fitness napretka"
 
 1. Šta od ličnih podataka treba da unese korisnik aplikacije ?\
-   _Korisnik treba inicijalno, osim neophodnih podataka preko kojih se prijavljuje na aplikaciju (korisničko ime i lozinka), unijeti i svoju visinu, težinu ali i ciljanu težinu kako bi se pri samom kreiranju računa ustanovila adekvatna ishrana i trening kako bi se ciljana težina i dostigla. Dodatno unosi se i spol (zbog eventualnih razlika u fitness vježbama) kao i godina rođenja._
+   _Korisnik treba inicijalno, osim neophodnih podataka preko kojih se prijavljuje na aplikaciju (korisničko ime i lozinka), unijeti i svoju visinu, težinu ali i ciljanu kilaže kako bi se pri samom kreiranju računa ustanovila adekvatna ishrana i trening za dostizanje ciljane kilaže. Dodatno, unosi se i spol (zbog eventualnih razlika u fitness vježbama) kao i godina rođenja._
 
 2. Da li se trebaju razlikovati vježbe za muškarce i za žene ?\
    _Ovo je veoma poželjno s obzirom da je poznato da muškarci i žene stavljaju fokus na različite vježbe i različite mišićne grupe._
-3. Da li treba aplikacija imati program koji će preporučiti koje vježbe istezanja su potrebne za ublažavanje bolova u određenim dijelovima tijela ?
+
+3. Da li treba aplikacija imati program koji će preporučiti koje vježbe istezanja su potrebne za ublažavanje bolova u određenim dijelovima tijela ?\
    _Nije u fokusu aplikacije ali svakako ukoliko uočite da je takvo nešto moguće implementirati bez prevelikih poteškoća otvoreni smo i za to._
 
 4. Da li je potrebno da korisnik svakodnevno unosi svoju kilažu ?\
-   _Nije potreban svakodnevni unos kilaže no definitivno treba postojati neki vid notifikacije ukoliko korisnik nije već drugo vremena unio istu u suprotnom aplikacija gubi način praćenja napretka korisnika_
+   _Nije potreban svakodnevni unos kilaže no definitivno treba postojati neki vid notifikacije ukoliko korisnik nije već drugo vremena unio istu u suprotnom aplikacija gubi način praćenja napretka korisnika._
 
 5. Da li korisnik treba da izabere vježbe koje će raditi na osnovu dijela tijela koji želi da ojača ?\
-   _Korisnik bira vježbe tako što filtrira iste po mišićnim grupama. Na primjer, filtriranje za mišićnu grupu "Grudi" uzrokuje prikaz liste od najpoznatijih vježbi za tu mišićnu grupu a koje su se pokazale vrlo efikasnim._
+   _Korisnik bira vježbe tako što filtrira iste po mišićnim grupama. Na primjer, filtriranje za mišićnu grupu "Noge" uzrokuje prikaz liste od najpoznatijih vježbi za tu mišićnu grupu a koje su se pokazale vrlo efikasnim._
 
 6. Šta se očekuje dodatno da aplikacija radi, koje sve njene mogućnosti trebaju biti ?\
    _Glavni cilj aplikacije je praćenje napretka korisnika u smislu dostizanja ciljane kilaže. S tim na umu aplikacija treba da preporuči korisniku koliko on treba kalorija da unosi dnevno na osnovu njegove trenutne visine i kilaže kako bi što prije postigao svoje ciljeve._ 
